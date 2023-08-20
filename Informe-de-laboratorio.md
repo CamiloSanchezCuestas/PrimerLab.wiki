@@ -173,26 +173,6 @@ Para la primera práctica de laboratorio del curso de Administración de Redes, 
 ##### 3.2.4.2 Dispositivos IoT.
 
 
-
-![Imagen 27]()
-> Imagen 27 - .
-
-![Imagen 28]()
-> Imagen 28 -.
-
-###### 3.2.4.3 Configuración Host
-
-
-
-![Imagen 29]()
-> Imagen 29 -.
-
-#### 3.2.5 Configuración Avanzada Cloud
-
-
-![Imagen 30]()
-> Imagen 30 - .
-
 #### 3.2.6 Configuración Avanzada Per VLAN Rapid Spanning Tree y RIPv2
 
 ##### 3.2.6.1 Per Vlan Rapid Spanning Tree
@@ -201,36 +181,28 @@ Para la primera práctica de laboratorio del curso de Administración de Redes, 
 ##### 3.2.6.2 RIPv2
 
 
-![Imagen 31]()
-> Imagen 31 -.
+
 
 
 ### 3.4 Verificación General 
 
 #### 3.4.1 Verificación configuración routers y switches
 
-![Imagen 32]()
-> Imagen 32 - .
 
-![Imagen 33]()
-> Imagen 33 - .
+
+
 
 #### 3.4.2 Verificación DHCP
 
 
 
-![Imagen 34]()
-> Imagen 34 - .
+
 
 #### 3.4.3 
 
 
 
-![Imagen 35]()
-> Imagen 35 - .
 
-![Imagen 36]()
-> Imagen 36 -.
 
 #### 3.4.4 Verificación Conectividad Vlans
 
@@ -238,58 +210,24 @@ Para la primera práctica de laboratorio del curso de Administración de Redes, 
 
 
 
-![Imagen 37]()
-> Imagen 37 - .
+
 
 ###### 3.4.4.2 Conectividad diferente Vlan
 
 
-![Imagen 38]()
-> Imagen 38 -.
 
 #### 3.4.5 Verificación Socket-TCP
 
 
-
-![Imagen 39]()
-> Imagen 39 - .
-
 #### 3.4.6 Verificación RIPV2
-
-
-![Imagen 40]()
-> Imagen 40 - .
 
 #### 3.4.7 Verificación servidores WEB Y DNS
 
-
-![Imagen 41]()
-> Imagen 41 - .
-
 #### 3.4.8 Verificación Acceso a gestión IoT
-
-
-![Imagen 42]()
-> Imagen 42 - .
-
-![Imagen 43]()
-> Imagen 43 - .
 
 #### 3.4.9 Verificación controlar dispositivos IoT
 
-
-
-![Imagen 44]()
-> Imagen 44 - .
-
 #### 3.4.10 Verificación acceso a pagina WEB
-
-
-
-![Imagen 45]()
-> Imagen 45 - .
-
-
 
 ***
 ## 4. RESULTADOS Y ANÁLISIS
@@ -312,7 +250,9 @@ Para la primera práctica de laboratorio del curso de Administración de Redes, 
 ***
 ## 5. Retos y Recomendaciones del grupo de trabajo
 
+A lo largo de la práctica de laboratorio se presentaron problemas, obstáculos y retos que pudieron frenar la realización del mismo, pero después de hacer la debida investigación dichos retos fueron fáciles de superar. A continuación se exponen los retos que tuvo que enfrentar el grupo de trabajo y que solución encontraron para estos mismos:
 
+Durante el establecimiento de la topología de red empresarial dada por el docente dentro de nuestro archivo .pkt, se nos presentaron obstáculos al trabajar con el router recomendado para la práctica de laboratorio, ya que este no contaba con un puerto designado para el cable serial, el cual es esencial para generar conexión con otros routers. Después de investigar y evaluar soluciones, el grupo de trabajo optó por una actualización de los routers que habilitara la conectividad serial, para hacer de esto posible se apagaron todos los routers y se les agregó el módulo "NM-4A/S". Dicho módulo proporciona los puertos necesarios para el cable serial requerido y así genera la conexión entre routers. Ya con este problema resuelto el grupo de trabajo fue capaz de seguir adelante con la asignación de direcciones IP, tal como se vio en el apartado de montaje.
 ***
 ## 6. Conclusiones
 
