@@ -11,9 +11,7 @@ Para la primera práctica de laboratorio del curso de Administración de Redes, 
 
 ### 2.1 Dispositivos Utilizados 
 
- 
-
-
+En la topología se utilizaron un total de 6 routers, un multilayer switch, 6 switches, 8 computadores, 4 ip phones, 2 impresoras y los servidores. Estos servidores son: uno DHCP para asignar ips en la intranet Bogotá, además de un DNS y un WEB para la la pagina web y el reconocimiento de ips dentro del DMZ.
 
 ![Image1]()
 > Imagen 1 - .
@@ -21,7 +19,7 @@ Para la primera práctica de laboratorio del curso de Administración de Redes, 
 
 ### 2.2 Sala de Redes
 
-
+4 de los routers estan asignados como Internet Service Providers, uno para Internet, uno para Bogotá, uno para Madrid y el FL que conecta Bogotá y Madrid. A esto se le añade la intranet de Bogota que se conecta al ISP de Bogotá, esta intranet esta conformada por una zona demilitarizada (DMZ) que contiene un servidor web y otro dns, y 3 switches que conectan 4 computadores, 2 ip phones, 2 impresoras y un servidor DHCP al resto de la topología. Similarmente, la intranet de Madrid cuenta con la misma estructura, excepto por el servidor DHCP y la zona DMZ.
 
 ![Tabla 1]()
 > Tabla 1 - .
