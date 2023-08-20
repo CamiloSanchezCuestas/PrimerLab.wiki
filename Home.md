@@ -11,7 +11,7 @@ Para la primera práctica de laboratorio del curso de Administración de Redes, 
 
 ### 2.1 Dispositivos Utilizados 
 
-En la topología se utilizaron un total de 6 routers, un multilayer switch, 6 switches, 8 computadores, 4 ip phones, 2 impresoras y los servidores. Estos servidores son: uno DHCP para asignar ips en la intranet Bogotá, además de un DNS y un WEB para la la pagina web y el reconocimiento de ips dentro del DMZ.
+Después de revisar los ítems y requerimientos del laboratorio, el grupo de trabajo hizo uso de la topología de red empresarial para detectar los distintos dispositivos con los que el grupo de trabajo iba a trabajar, separándolos a partir de si eran dispositivos intermedios o terminales. En el caso de los dispositivos terminales se podían evidenciar 8 PC's enumerados consecutivamente, 2 impresoras, 4 ip phones, aparte de los servidores. En el caso de los dispositivos intermedios, se podían evidenciar 6 routers, 1 multilayer switch y 6 switches. A continuación se puede apreciar una imágen con la topología de red, en donde los dispositivos intermedios están señalizados con un color rojo y los dispositivos terminales con un color azul.
 
 ![Image1]()
 > Imagen 1 - .
