@@ -65,16 +65,8 @@ Después de revisar los ítems y requerimientos del laboratorio, el grupo de tra
 #### 3.1.1 Configuración básica switches y routers
 
 
-
 #### 3.1.2 Configuración básica controlador
 
-
-
-![Imagen 6]()
-> Imagen 6 - .
-
-![Imagen 7]()
-> Imagen 7 - .
 
 #### 3.1.3 Configuración hosts
 
@@ -82,94 +74,13 @@ Después de revisar los ítems y requerimientos del laboratorio, el grupo de tra
 #### 3.1.4 Configuración servidores
 
 
-![Imagen 8]()
-> Imagen 8 - .
-
-![Imagen 9]()
-> Imagen 9 - .
-
-![Imagen 10]()
-> Imagen 10- .
-
-![Imagen 11]()
-![Imagen]()
-> Imagen 11 - .
-
-![Imagen 12]()
-> Imagen 12 - . 
-
 ### 3.2 .
 
 #### 3.2.1 Configuración avanzada (Wireless) controlador y access point [4]
 
-
-
-![Imagen 13]()
-> Imagen 13 - .
-
-
-![Imagen 14]()
-> Imagen 14 - .
-
-![Imagen 15]()
-> Imagen 15 - .
-
-![Imagen 16]()
-> Imagen 16 - .
-
-![Imagen 17]()
-> Imagen 17 - .
-
-![Imagen 18]()
-> Imagen 18 - .
-
-![Imagen 19]()
-> Imagen 19 - .
-
-
-
-![Imagen 20]()
-> Imagen 20 - .
-
-
 #### 3.2.2 Configuración avanzada DHCP
 
-
-![Imagen 21]()
-> Imagen 21 -.
-
 #### 3.2.3 Configuración Avanzada Lan servidores
-
-
-![Imagen 22]()
-> Imagen 22 -.
-
-
-
-![Imagen 23]()
-> Imagen 23 -.
-
-#### 3.2.4 Configuración Avanzada Mi Casa Inteligente (Iot)
-
-##### 3.2.4.1 Homegateaway
-
-
-
-![Imagen 24]()
-> Imagen 24 - .
-
-![Imagen 25]()
-> Imagen 25 - .
-
-
-
-![Imagen 26]()
-> Imagen 26 - .
-
-
-
-##### 3.2.4.2 Dispositivos IoT.
-
 
 #### 3.2.6 Configuración Avanzada Per VLAN Rapid Spanning Tree y RIPv2
 
@@ -221,9 +132,6 @@ Después de revisar los ítems y requerimientos del laboratorio, el grupo de tra
 
 #### 3.4.7 Verificación servidores WEB Y DNS
 
-#### 3.4.8 Verificación Acceso a gestión IoT
-
-#### 3.4.9 Verificación controlar dispositivos IoT
 
 #### 3.4.10 Verificación acceso a pagina WEB
 
