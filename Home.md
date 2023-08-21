@@ -211,18 +211,24 @@ Para satisfacer los requisitos de los filtros de paquetes establecidos por el De
 
 #### 3.4.2 Verificación DHCP
 
-![Image 4]()
-> Imagen 9 - Verificación DHCP.
+![Image 4](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/285c02cd8a5781b0623324f471b823b2fbbfd6da/veriDHCP.jpeg)
+> Imagen 9 - Verificación DHCP de un PC.
+
+![Image 4](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/285c02cd8a5781b0623324f471b823b2fbbfd6da/veriDHCP2.jpeg)
+> Imagen 10 - Verificación Vlan Servidor DHCP.
 
 #### 3.4.3 Verificación Conectividad Vlans
 
-![Image 4]()
-> Imagen 10 - Verificación conectividad misma y diferente Vlans.
+![Image 4](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/285c02cd8a5781b0623324f471b823b2fbbfd6da/VERIvlans.jpeg)
+> Imagen 11 - Verificación Vlans switches.
+
+![Image 4](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/285c02cd8a5781b0623324f471b823b2fbbfd6da/veriping.jpeg)
+> Imagen 11 - Verificación conectividad misma y diferente Vlans.
 
 #### 3.4.7 Verificación servidores WEB y DNS
 
-![Image 4]()
-> Imagen 11 - Verificación servidores WEB y DNS.
+![Image 4](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/285c02cd8a5781b0623324f471b823b2fbbfd6da/veriwebdns.jpeg)
+> Imagen 12 - Verificación servidores WEB y DNS.
 
 ***
 ## 4. RESULTADOS Y ANÁLISIS
