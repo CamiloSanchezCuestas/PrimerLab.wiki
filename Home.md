@@ -151,7 +151,7 @@ En resumen, este detallado esquema de direccionamiento permite una distribución
 Tabla de direccionamiento: 
 
 ![Image 4](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/7e39e44f8e4c9cb3ce592c280fc8c6d4760daf11/TabDirecciona.jpg)
-> Tabla direccionamiento de la red.
+> Imagen 6 - Tabla direccionamiento de la red.
  
 ***
 
@@ -190,19 +190,18 @@ WEB
 
 Se solicitó añadir un servidor DHCP a la intranet, así que la siguiente tarea consistió en habilitar el router para asignar direcciones IP automáticamente mediante este servidor. Utilizamos el comando "dhcp pool" para cada VLAN, configurando la "network", la puerta de enlace predeterminada y los servidores DNS. Dado que el switch ya tenía conocimiento de a qué dispositivo asignar la dirección IP en función de la VLAN, este proceso se automatizó de manera eficiente.
 
-### 3.2 .
 
-#### 3.2.2 Configuración Routing Protocol OSPF
+#### 3.1.3 Configuración Routing Protocol OSPF
 
 Para garantizar el acceso de todos los dispositivos se implemento el protocolo de enrutamiento OSPF, en cada router con conección al Internet/ISP. La configuración de OSPF se realizó en todos los routers mediante el comando "router ospf 1". Esto nos permitió definir las direcciones de las conexiones seriales en cada router, lo que facilitó la transferencia de información entre la red de Madrid y los servidores. En los routers conectados a las redes también configuramos el paso de tráfico de cada VLAN de manera adecuada, garantizando una comunicación fluida y segura.
 
-#### 3.2.3 Configuración ACL y NAT
+#### 3.1.4 Configuración ACL y NAT
 
 Para satisfacer los requisitos de los filtros de paquetes establecidos por el Departamento de Tecnología, necesitaremos utilizar servicios de Network Address Translation (NAT) y listas de control de acceso (ACL) en los routers de la red. ACL se usa con el proposito de limitar y restringir los accesos desde distintos puertos y routers de cada intranet, y el NAT se implementa para traducir direcciones IP de origen o destino en caso de ser necesario. Estas tecnologías en tándem aseguran una comunicación efectiva bajo las restricciones de Departamento de Tecnología.
 
-### 3.4 Verificación General 
+### 3.2 Verificación General 
 
-#### 3.4.1 Verificación configuración routers y switches
+#### 3.2.1 Verificación configuración routers y switches
 
 ![Image 4](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/d875b85236bc6a797843a65b7f41c4eaa7314a75/VeriSwitches.jpeg)
 > Imagen 7 - Verificación Switches.
@@ -210,15 +209,15 @@ Para satisfacer los requisitos de los filtros de paquetes establecidos por el De
 ![Image 4](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/d875b85236bc6a797843a65b7f41c4eaa7314a75/VeriRouter.jpeg)
 > Imagen 8 - Verificación Router .
 
-#### 3.4.2 Verificación DHCP
+#### 3.2.2 Verificación DHCP
 
-![Image 4](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/285c02cd8a5781b0623324f471b823b2fbbfd6da/veriDHCP.jpeg)
+![Image 4](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/285c02cd8a5781b0623324f471b823b2fbbfd6da/VeriDHCP.jpeg)
 > Imagen 9 - Verificación DHCP de un PC.
 
 ![Image 4](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/285c02cd8a5781b0623324f471b823b2fbbfd6da/veriDHCP2.jpeg)
 > Imagen 10 - Verificación Vlan Servidor DHCP.
 
-#### 3.4.3 Verificación Conectividad Vlans
+#### 3.2.3 Verificación Conectividad Vlans
 
 ![Image 4](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/285c02cd8a5781b0623324f471b823b2fbbfd6da/VERIvlans.jpeg)
 > Imagen 11 - Verificación Vlans switches.
@@ -226,7 +225,7 @@ Para satisfacer los requisitos de los filtros de paquetes establecidos por el De
 ![Image 4](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/285c02cd8a5781b0623324f471b823b2fbbfd6da/veriping.jpeg)
 > Imagen 11 - Verificación conectividad misma y diferente Vlans.
 
-#### 3.4.7 Verificación servidores WEB y DNS
+#### 3.2.4 Verificación servidores WEB y DNS
 
 ![Image 4](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/285c02cd8a5781b0623324f471b823b2fbbfd6da/veriwebdns.jpeg)
 > Imagen 12 - Verificación servidores WEB y DNS.
