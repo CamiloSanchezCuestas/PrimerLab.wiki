@@ -103,6 +103,8 @@ Al igual que en BOG, utilizaremos subredes /22 para alojar más de 1000 hosts. L
 DMZ: 161.130.3.0/24:
 Dado que solo necesitamos 10 direcciones IP, podemos ajustar la máscara de subred a /28 (255.255.255.240). Esto nos proporciona 16 direcciones IP, de las cuales 14 son utilizables para hosts.
 
+Tabla de Subneteo: 
+
 ![Imagen 3](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/4bf0d827ddb61bb63d962fbdc61d38f27d1c6941/SubneteoTab.jpg)
 > Imagen 3 - .
 
