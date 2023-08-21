@@ -21,6 +21,47 @@ Después de revisar los ítems y requerimientos del laboratorio, el grupo de tra
 
 4 de los routers estan asignados como Internet Service Providers, uno para Internet, uno para Bogotá, uno para Madrid y el FL que conecta Bogotá y Madrid. A esto se le añade la intranet de Bogota que se conecta al ISP de Bogotá, esta intranet esta conformada por una zona demilitarizada (DMZ) que contiene un servidor WEB y otro DNS, y 3 switches que conectan 4 computadores, 2 ip phones, 2 impresoras y un servidor DHCP al resto de la topología. Similarmente, la intranet de Madrid cuenta con la misma estructura, excepto por el servidor DHCP y la zona DMZ.
 
+Para establecer una estructura de conexión en nuestra simulación en Cisco, hemos dispuesto los dispositivos siguiendo sus conexiones preexistentes. En el Rack 1, hemos asignado los siguientes dispositivos:
+
+Rack 1:
+- DNS Server
+- Web Server
+- Patch Panel B
+- Patch Panel Interconexión 1
+
+En el Rack 2, hemos acomodado:
+
+Rack 2:
+- DHCP Server
+- R1_BOG
+- SW1 Intranet
+- SW2 Intranet
+- SW3 Intranet
+- Patch Panel Interconexión 2
+
+En el Rack 3, se localizan:
+
+Rack 3:
+- SW_DMZ
+- ISP BOG
+- ISP FL
+- ISP ESP
+- ISP NET
+- Patch Panel Interconexión 3
+
+Finalmente, en el Rack 4 hemos asignado:
+
+Rack 4:
+- Multilayer Switch 0
+- SW4 Intranet
+- SW5 Intranet
+- R2 ESP
+- Patch Panel Interconexión 4
+
+Hemos llevado a cabo estas conexiones utilizando los Patch Panel Interconexión, que se conectan mediante conexiones directas "punchdown". Por otro lado, los dispositivos como impresoras, computadoras y teléfonos están conectados a través de "copper wall mount". Cada uno de estos dispositivos está conectado al Jack 2 y su conexión "punchdown" se vincula en el primer rack, en el Patch Panel B.
+
+Este enfoque de organización y conexión asegura una estructura lógica y ordenada para nuestra simulación en Cisco, facilitando la administración y la representación de la red.
+
 ![Tabla 1]()
 > Tabla 1 - .
 
