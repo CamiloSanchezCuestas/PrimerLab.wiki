@@ -259,6 +259,13 @@ La tabla también describe otros dispositivos como impresoras, teléfonos IP y s
 
 ### 4.2 Pregunta 2
 
+Las tablas de direccionamiento presentadas detallan la asignación de direcciones IP en diferentes segmentos de una red empresarial. En ellas, se especifican las subredes, máscaras de subred, rangos de direcciones IP y VLANs correspondientes para dispositivos como PCs, impresoras, servidores y switches en las redes "Intranet BOG", "Intranet MAD" y "DMZ". Este enfoque metódico de direccionamiento es crucial para el funcionamiento fluido de una red empresarial, ya que permite la identificación y comunicación eficiente entre dispositivos, segmentando el tráfico según la función y ubicación. Además, se emplea el protocolo de enrutamiento OSPF (Open Shortest Path First) para garantizar la conectividad en la red de Madrid. OSPF es un protocolo de estado de enlace que calcula las rutas más cortas y actualiza automáticamente la tabla de enrutamiento, permitiendo que la red de Madrid acceda a los servidores a través de un enrutamiento eficiente y confiable.
+
+Para habilitar el acceso a la página web y los servidores DNS, se configuran el servidor web y el servidor DNS en la red DMZ. Se establecen restricciones utilizando listas de control de acceso (ACLs) para determinar qué dispositivos pueden acceder a través de los puertos 80 y 443. Esto se conoce como control de acceso basado en puertos (Port-Based Access Control), y asegura que los usuarios adecuados accedan a los recursos apropiados en función del protocolo utilizado.
+
+En la red "Intranet BOG", la asignación de direcciones IP se realiza mediante un servidor DHCP que automáticamente proporciona direcciones IP a dispositivos en la red, garantizando una administración centralizada y eficiente de las direcciones IP. En cambio, en la red "Intranet MAD", el enrutador (router) asume la función de servidor DHCP mediante la configuración de "dhcp pool", permitiendo que los dispositivos de esa red reciban direcciones IP automáticamente.
+
+En conjunto, esta planificación y configuración detallada optimiza la conectividad, seguridad y administración de una red empresarial, permitiendo una comunicación efectiva, acceso a recursos y gestión simplificada de direcciones IP.
 
 
 ### 4.3 Pregunta 3
