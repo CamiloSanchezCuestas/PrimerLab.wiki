@@ -111,6 +111,42 @@ Tabla de Subneteo:
 
 #### Direccionamiento
 
+En la arquitectura de red detallada en la tabla de direccionamiento, se establece un esquema de asignación de direcciones IP para distintos dispositivos y redes, tanto en la Intranet de Bogotá (BOG) como en la Intranet de Madrid (MAD), así como en la zona de la Demilitarized Zone (DMZ) y enlaces de Internet. A continuación, se proporciona una descripción detallada de este direccionamiento:
+
+Intranet BOG:
+
+Guest VLAN (VLAN 10): Los dispositivos PC1 a PC3 están asignados a esta VLAN. Cada uno recibe direcciones IP de la subred 172.18.0.0/22, lo que permite hasta 1022 hosts. Por ejemplo, PC1 tiene la dirección IP 172.18.0.4 y el rango de hosts disponibles es de 172.18.0.4 a 172.18.3.254.
+
+Internal VLAN (VLAN 4): Los dispositivos PC2 a PC4 se encuentran en esta VLAN, con direcciones IP de la subred 172.18.4.0/22. Por ejemplo, PC2 tiene la dirección IP 172.18.4.4 y el rango de hosts disponibles es de 172.18.4.4 a 172.18.7.254.
+
+ServerPrint VLAN (VLAN 8): Las impresoras y el servidor DHCP están asignados a esta VLAN. Por ejemplo, Printer0 tiene la dirección IP 172.18.8.4 y el rango de hosts disponibles es de 172.18.8.4 a 172.18.11.254.
+
+VOIP VLAN (VLAN 16): Los teléfonos IP se encuentran en esta VLAN, con direcciones IP de la subred 172.18.16.0/22. Por ejemplo, IP phone0 tiene la dirección IP 172.18.16.1 y el rango de hosts disponibles es de 172.18.16.1 a 172.18.19.254.
+
+Switches y Enrutador (VLANs 10, 4, 8, 16, 20): Los switches SW1, SW2, SW3_intranet y el enrutador R1_BOG están conectados a múltiples VLANs. Sus direcciones IP y máscaras de subred se configuran para permitir la comunicación en las respectivas VLANs.
+
+Intranet MAD:
+
+Guest VLAN (VLAN 10): Los dispositivos PC5 a PC8 están asignados a esta VLAN. Cada uno recibe direcciones IP de la subred 10.2.0.0/22. Por ejemplo, PC5 tiene la dirección IP 10.2.0.4 y el rango de hosts disponibles es de 10.2.0.4 a 10.2.3.254.
+
+Internal VLAN (VLAN 4): Los dispositivos PC6 y PC7 se encuentran en esta VLAN, con direcciones IP de la subred 10.2.4.0/22. Por ejemplo, PC6 tiene la dirección IP 10.2.4.4 y el rango de hosts disponibles es de 10.2.4.4 a 10.2.7.254.
+
+ServerPrint VLAN (VLAN 8): Las impresoras están asignadas a esta VLAN, con direcciones IP de la subred 10.2.8.0/22. Por ejemplo, Printer2 tiene la dirección IP 10.2.8.4 y el rango de hosts disponibles es de 10.2.8.4 a 10.2.11.254.
+
+VOIP VLAN (VLAN 16): Los teléfonos IP se encuentran en esta VLAN, con direcciones IP de la subred 10.2.16.0/22. Por ejemplo, IP phone2 tiene la dirección IP 10.2.16.4 y el rango de hosts disponibles es de 10.2.16.4 a 10.2.19.254.
+
+Switches y Multilayer Switch (VLANs 10, 4, 8, 16, 20): Los switches SW4, SW5, MSW0_intranet y el multilayer switch están conectados a múltiples VLANs y su configuración se adapta a la asignación de direcciones en cada VLAN.
+
+DMZ:
+
+Vlan1 (DMZ): El switch SW_DMZ está en esta VLAN con la dirección IP 161.130.3.1 y máscara de subred 255.255.255.240.
+
+Web_Server y DNS server: Cada uno de estos servidores está asignado a una dirección IP específica en la red DMZ (161.130.3.2 y 161.130.3.3), con máscara de subred 255.255.255.240.
+
+Internet:
+
+R1_BOG, ISP_BOG, ISP_NET, ISP_ESP: Los enrutadores y proveedores de servicios están configurados con direcciones IP y máscaras de subred adecuadas para su función en la red.
+En resumen, este detallado esquema de direccionamiento permite una distribución eficiente de direcciones IP en función de las necesidades específicas de cada red y VLAN
 
 
 ![Image 4]()
