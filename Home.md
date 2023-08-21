@@ -63,10 +63,10 @@ Hemos llevado a cabo estas conexiones utilizando los Patch Panel Interconexión,
 Este enfoque de organización y conexión asegura una estructura lógica y ordenada para nuestra simulación en Cisco, facilitando la administración y la representación de la red.
 
 ![Tabla 1](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/a928f9a54c09ecc0d3cdc222092ec503c2e7a5e4/IMG1salaredes.jpg)
-> Tabla 1 - .
+> Tabla 1 - Cableado estructurado desde vista lógica.
 
 ![Tabla 2](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/a928f9a54c09ecc0d3cdc222092ec503c2e7a5e4/IMG2salaredes.jpg)
-> Tabla 2 - .
+> Tabla 2 - Racks con cableado estructurado.
 
 ### 2.3 Topología
 
