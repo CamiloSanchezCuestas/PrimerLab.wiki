@@ -234,7 +234,25 @@ Para satisfacer los requisitos de los filtros de paquetes establecidos por el De
 ## 4. RESULTADOS Y ANÁLISIS
 
 ### 4.1 Pregunta 1
+Tabla subneteo:
 
+![Image 7](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/4bf0d827ddb61bb63d962fbdc61d38f27d1c6941/SubneteoTab.jpg)
+
+Esta tabla describe la configuración de direccionamiento en la red de manera detallada. Cada fila representa una subred específica dentro de cada segmento de la red, y proporciona información esencial para comprender cómo las direcciones IP están asignadas y cómo se divide el espacio de direcciones.
+
+Por ejemplo, en la red "Intranet BOG", la primera fila indica que la subred "172.18.0.0/22" utiliza una máscara de subred "255.255.252.0". Esta máscara permite que existan 1022 direcciones IP disponibles en esa subred. El rango de direcciones IP utilizables en esta subred va desde "172.18.0.1" hasta "172.18.3.254". Lo mismo ocurre con las otras subredes en "Intranet BOG" y también en "Intranet MAD".
+
+En la red "DMZ", la subred "161.130.3.0/28" está configurada con una máscara de subred "255.255.255.240", lo que significa que hay 16 direcciones IP disponibles en total. El rango de direcciones IP va desde "161.130.3.1" hasta "161.130.3.14".
+
+En resumen, esta tabla ofrece una visión rápida y clara de cómo se asignan las direcciones IP en cada subred, cuántas direcciones son utilizables y cuáles son los rangos específicos para cada segmento de la red. Esto facilita la administración y el seguimiento del direccionamiento en la red en general.
+
+Tabla direccionamiento: 
+
+![Image 6](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/7e39e44f8e4c9cb3ce592c280fc8c6d4760daf11/TabDirecciona.jpg)
+
+La tabla de direccionamiento desglosa cómo se han asignado las direcciones IP en la red para diferentes dispositivos y segmentos específicos. Cada fila de la tabla representa un conjunto de dispositivos conectados a una VLAN particular y proporciona información clave sobre su configuración de red. Por ejemplo, en la red Intranet BOG, los dispositivos PC1 a PC3 pertenecen a la VLAN "Guest". Estos dispositivos tienen direcciones IP dentro de la subred 172.18.0.0/22. Por ejemplo, PC1 posee la dirección IP 172.18.0.4, y el rango de direcciones disponibles para esta VLAN abarca desde 172.18.0.4 hasta 172.18.3.254.
+
+La tabla también describe otros dispositivos como impresoras, teléfonos IP y switches, todos vinculados a sus respectivas VLANs y puertos. Esto posibilita la segmentación ordenada de la red, asegurando que los dispositivos dentro de una misma VLAN puedan comunicarse eficientemente entre sí. Además, se detallan conexiones importantes, como los enlaces entre los routers y proveedores de servicios en Internet, lo que contribuye a una comprensión completa de cómo los datos fluyen a través de la red. En resumen, la tabla de direccionamiento es una herramienta esencial para organizar y administrar las direcciones IP en la red, permitiendo un enrutamiento efectivo y una comunicación fluida entre los dispositivos.
 
 
 
