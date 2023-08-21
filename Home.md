@@ -236,7 +236,6 @@ En conclusión, el grupo de trabajo considera que la presente práctica de labor
 
 ***
 
-***
 ## 7. Referencias
 
 [1] 
