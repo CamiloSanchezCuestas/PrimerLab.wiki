@@ -167,10 +167,10 @@ Para satisfacer los requisitos de los filtros de paquetes establecidos por el De
 
 #### 3.4.1 Verificación configuración routers y switches
 
-![Image 4]()
+![Image 4](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/d875b85236bc6a797843a65b7f41c4eaa7314a75/VeriSwitches.jpeg)
 > Imagen 7 - Verificación Switches.
 
-![Image 4]()
+![Image 4](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/d875b85236bc6a797843a65b7f41c4eaa7314a75/VeriRouter.jpeg)
 > Imagen 8 - Verificación Router .
 
 #### 3.4.2 Verificación DHCP
