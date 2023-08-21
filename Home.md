@@ -167,9 +167,11 @@ Para satisfacer los requisitos de los filtros de paquetes establecidos por el De
 
 #### 3.4.1 Verificación configuración routers y switches
 
+![Image 4]()
+> Imagen 7 - Verificación Switches.
 
-
-
+![Image 4]()
+> Imagen 8 - Verificación Router .
 
 #### 3.4.2 Verificación DHCP
 
