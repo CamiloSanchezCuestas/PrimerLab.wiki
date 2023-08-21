@@ -254,9 +254,6 @@ La tabla de direccionamiento desglosa cómo se han asignado las direcciones IP e
 
 La tabla también describe otros dispositivos como impresoras, teléfonos IP y switches, todos vinculados a sus respectivas VLANs y puertos. Esto posibilita la segmentación ordenada de la red, asegurando que los dispositivos dentro de una misma VLAN puedan comunicarse eficientemente entre sí. Además, se detallan conexiones importantes, como los enlaces entre los routers y proveedores de servicios en Internet, lo que contribuye a una comprensión completa de cómo los datos fluyen a través de la red. En resumen, la tabla de direccionamiento es una herramienta esencial para organizar y administrar las direcciones IP en la red, permitiendo un enrutamiento efectivo y una comunicación fluida entre los dispositivos.
 
-
-
-
 ### 4.2 Pregunta 2
 
 Las tablas de direccionamiento presentadas detallan la asignación de direcciones IP en diferentes segmentos de una red empresarial. En ellas, se especifican las subredes, máscaras de subred, rangos de direcciones IP y VLANs correspondientes para dispositivos como PCs, impresoras, servidores y switches en las redes "Intranet BOG", "Intranet MAD" y "DMZ". Este enfoque metódico de direccionamiento es crucial para el funcionamiento fluido de una red empresarial, ya que permite la identificación y comunicación eficiente entre dispositivos, segmentando el tráfico según la función y ubicación. Además, se emplea el protocolo de enrutamiento OSPF (Open Shortest Path First) para garantizar la conectividad en la red de Madrid. OSPF es un protocolo de estado de enlace que calcula las rutas más cortas y actualiza automáticamente la tabla de enrutamiento, permitiendo que la red de Madrid acceda a los servidores a través de un enrutamiento eficiente y confiable.
@@ -268,7 +265,6 @@ En la red "Intranet BOG", la asignación de direcciones IP se realiza mediante u
 En conjunto, esta planificación y configuración detallada optimiza la conectividad, seguridad y administración de una red empresarial, permitiendo una comunicación efectiva, acceso a recursos y gestión simplificada de direcciones IP.
 
 
-
 ***
 ## 5. Retos y Recomendaciones del grupo de trabajo
 
@@ -278,7 +274,7 @@ Durante el establecimiento de la topología de red empresarial dada por el docen
 ***
 ## 6. Conclusiones
 
-En conclusión, el grupo de trabajo considera que la presente práctica de laboratorio fue un éxito. De forma sintetizada, se puede afirmar que se satisfacen las necesidades de la topología de red, así como existe una correcta comunicación entre los múltiples dispositivos de la topología y sin retardos en estas mismas. Al momento de presentar problemas en el transcurso de la práctica de laboratorio el grupo fue capaz de revisar, investigar y dar solución a dichos obstáculos y llegar al resultado final de la práctica. Por otro lado, se le pudo dar respuesta a las preguntas planteadas por el docente dentro del documento dado al grupo de trabajo. Se pudo realizar la topología presente en el documento y construir las redes WAN y LAN requeridas utilizando subnetting-VLSM. De la misma forma, se pudo configurar los servicios DHCP, NAT Y ACL dentro de las redes LAN dadas, así como el servicio HTTP y DNS para contenidos WEB; el cual posteriormente permitió al grupo de trabajo realizar una simulación y de ella analizar el flujo de datos del servicio HTTP por toda la red empresarial.
+En conclusión, el grupo de trabajo considera que la presente práctica de laboratorio fue un éxito. De forma sintetizada, se puede afirmar que se satisfacen las necesidades de la topología de red, así como existe una correcta comunicación entre los múltiples dispositivos de la topología y sin retardos en estas mismas. Al momento de presentar problemas en el transcurso de la práctica de laboratorio el grupo fue capaz de revisar, investigar y dar solución a dichos obstáculos y llegar al resultado final de la práctica. Por otro lado, se le pudo dar respuesta a las preguntas planteadas por el docente dentro del documento dado al grupo de trabajo, a excepción de la tercera pregunta. Se pudo realizar la topología presente en el documento y construir las redes WAN y LAN requeridas utilizando subnetting-VLSM. De la misma forma, se pudo configurar los servicios DHCP, NAT Y ACL dentro de las redes LAN dadas, así como el servicio HTTP y DNS para contenidos WEB; el cual posteriormente permitió al grupo de trabajo realizar una simulación y de ella analizar el flujo de datos del servicio HTTP por toda la red empresarial.
 
 ***
 
