@@ -62,32 +62,45 @@ Para el caso de esta práctica de laboratorio, la topología de red empresarial 
 
 #### 3.1.1 Configuración básica switches y routers
 
+Primeramente, para habilitar la conectividad serial, se tomó la decisión de apagar todos los routers y agregarles el módulo "NM-4A/S". Este módulo proporciona los puertos necesarios para los cables seriales y permitirá las conexiones requeridas entre los routers. 
+Seguido a esto, se aplico la configuración básica de asignación de direcciones para todos los dispositivos, exceptuando los de la intranet Bogota, que tienen el server DHCP designado para eso. Además se definieron los hostnames y password (cisco) para cada dispositivo, junto con cada VLANs solicitada. La salidas troncales se conectaron a otros switches, routers y el multilayer switch, y los puertos de acceso a las impresoras, computadores y telefonos. 
+Al DMZ se le asignó la subred única 161.130.3.0/28, que por si sola satisface todos los requerimientos.
+Para la Intranet Bogotá se definieron las siguientes VLANs:
+Vlan Guest: "172.18.0.0/22"
+Vlan Internal: "172.18.4.0/22"
+Vlan ServerPrint: "172.18.8.0/22"
+Vlan VOIP: "172.18.12.0/22"
+Vlan Native: "172.18.16.0/22"
 
-#### 3.1.2 Configuración básica controlador
+Y para la intranet Madrid se definieron las siguientes VLANs:
+Vlan 10 (guest): 10.2.0.0/22
+Vlan 4 (internal): 10.2.4.0/22
+Vlan 8 (ServerPrint): 10.2.8.0/22
+Vlan 16 (VOIP): 10.2.16.0/22
+Vlan 20 (native): 10.2.20.0/22
+
+Una vez establecido este marco, pasamos a configurar los routers y a crear subinterfaces para cada VLAN existente.
+Para el multilayer switch se aplicó la misma configuración para definir las VLANs dentro de la intranet Madrid, con las mismas subredes previamente seleccionadas.
 
 
-#### 3.1.3 Configuración hosts
+#### 3.1.2 Configuración servidores
 
+DNS
+WEB
 
-#### 3.1.4 Configuración servidores
-
+Se solicitó añadir un servidor DHCP a la intranet, así que la siguiente tarea consistió en habilitar el router para asignar direcciones IP automáticamente mediante este servidor. Utilizamos el comando "dhcp pool" para cada VLAN, configurando la "network", la puerta de enlace predeterminada y los servidores DNS. Dado que el switch ya tenía conocimiento de a qué dispositivo asignar la dirección IP en función de la VLAN, este proceso se automatizó de manera eficiente.
 
 ### 3.2 .
 
-#### 3.2.1 Configuración avanzada (Wireless) controlador y access point [4]
+#### 3.2.1 Configuración avanzada DHCP
 
-#### 3.2.2 Configuración avanzada DHCP
+#### 3.2.2 Configuración Routing Protocol OSPF
 
-#### 3.2.3 Configuración Avanzada Lan servidores
+Para garantizar el acceso de todos los dispositivos se implemento el protocolo de enrutamiento OSPF, en cada router con conección al Internet/ISP. La configuración de OSPF se realizó en todos los routers mediante el comando "router ospf 1". Esto nos permitió definir las direcciones de las conexiones seriales en cada router, lo que facilitó la transferencia de información entre la red de Madrid y los servidores. En los routers conectados a las redes también configuramos el paso de tráfico de cada VLAN de manera adecuada, garantizando una comunicación fluida y segura.
 
-#### 3.2.6 Configuración Avanzada Per VLAN Rapid Spanning Tree y RIPv2
+#### 3.2.3 Configuración ACL y NAT
 
-##### 3.2.6.1 Per Vlan Rapid Spanning Tree
-
-
-##### 3.2.6.2 RIPv2
-
-
+Para satisfacer los requisitos de los filtros de paquetes establecidos por el Departamento de Tecnología, necesitaremos utilizar servicios de Network Address Translation (NAT) y listas de control de acceso (ACL) en los routers de la red. ACL se usa con el proposito de limitar y restringir los accesos desde distintos puertos y routers de cada intranet, y el NAT se implementa para traducir direcciones IP de origen o destino en caso de ser necesario. Estas tecnologías en tándem aseguran una comunicación efectiva bajo las restricciones de Departamento de Tecnología.
 
 
 
