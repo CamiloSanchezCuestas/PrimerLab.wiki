@@ -106,7 +106,7 @@ Dado que solo necesitamos 10 direcciones IP, podemos ajustar la máscara de subr
 Tabla de Subneteo: 
 
 ![Imagen 3](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/4bf0d827ddb61bb63d962fbdc61d38f27d1c6941/SubneteoTab.jpg)
-> Imagen 3 - .
+> Tabla de subneteo de direcciones IPv4.
 
 
 #### Direccionamiento
