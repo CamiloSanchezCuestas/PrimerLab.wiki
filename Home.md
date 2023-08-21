@@ -163,8 +163,6 @@ Para garantizar el acceso de todos los dispositivos se implemento el protocolo d
 
 Para satisfacer los requisitos de los filtros de paquetes establecidos por el Departamento de Tecnología, necesitaremos utilizar servicios de Network Address Translation (NAT) y listas de control de acceso (ACL) en los routers de la red. ACL se usa con el proposito de limitar y restringir los accesos desde distintos puertos y routers de cada intranet, y el NAT se implementa para traducir direcciones IP de origen o destino en caso de ser necesario. Estas tecnologías en tándem aseguran una comunicación efectiva bajo las restricciones de Departamento de Tecnología.
 
-
-
 ### 3.4 Verificación General 
 
 #### 3.4.1 Verificación configuración routers y switches
@@ -234,7 +232,7 @@ Durante el establecimiento de la topología de red empresarial dada por el docen
 ***
 ## 6. Conclusiones
 
-
+En conclusión, el grupo de trabajo considera que la presente práctica de laboratorio fue un éxito. De forma sintetizada, se puede afirmar que se satisfacen las necesidades de la topología de red, así como existe una correcta comunicación entre los múltiples dispositivos de la topología y sin retardos en estas mismas. Al momento de presentar problemas en el transcurso de la práctica de laboratorio el grupo fue capaz de revisar, investigar y dar solución a dichos obstáculos y llegar al resultado final de la práctica. Por otro lado, se le pudo dar respuesta a las preguntas planteadas por el docente dentro del documento dado al grupo de trabajo. Se pudo realizar la topología presente en el documento y construir las redes WAN y LAN requeridas utilizando subnetting-VLSM. De la misma forma, se pudo configurar los servicios DHCP, NAT Y ACL dentro de las redes LAN dadas, así como el servicio HTTP y DNS para contenidos WEB; el cual posteriormente permitió al grupo de trabajo realizar una simulación y de ella analizar el flujo de datos del servicio HTTP por toda la red empresarial.
 
 ***
 
