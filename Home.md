@@ -78,7 +78,30 @@ Para el caso de esta práctica de laboratorio, la topología de red empresarial 
 
 #### 2.3.1 Subneteo
 
+Subneteo para más de 1000 hosts en las redes de Intranet BOG y MAD, y para 10 hosts en la red DMZ:
 
+Para lograr una segmentación eficiente y aprovechar al máximo las direcciones IP disponibles, realizaremos un subneteo en las redes de Intranet BOG y MAD, mientras que en la red DMZ ajustaremos la máscara de subred para adaptarnos a la cantidad de hosts requerida.
+
+Intranet BOG: 172.18.0.0/16: 
+
+Para más de 1000 hosts, necesitamos subredes más pequeñas que un /16. Vamos a usar una máscara de /22 (255.255.252.0), lo que nos brinda 1024 direcciones IP por subred. Las cinco VLANs quedarán segmentadas de la siguiente manera:
+•	Guest (VLAN 10): 172.18.0.0/22
+•	Internal (VLAN 4): 172.18.4.0/22
+•	ServerPrint (VLAN 8): 172.18.8.0/22
+•	VOIP (VLAN 16): 172.18.16.0/22
+•	Native (VLAN 20): 172.18.20.0/22
+
+Intranet MAD: 10.2.0.0/8:
+
+Al igual que en BOG, utilizaremos subredes /22 para alojar más de 1000 hosts. Las cinco VLANs quedarán segmentadas así:
+•	Guest (VLAN 10): 10.2.0.0/22
+•	Internal (VLAN 4): 10.2.4.0/22
+•	ServerPrint (VLAN 8): 10.2.8.0/22
+•	VOIP (VLAN 16): 10.2.16.0/22
+•	Native (VLAN 20): 10.2.20.0/22
+
+DMZ: 161.130.3.0/24:
+Dado que solo necesitamos 10 direcciones IP, podemos ajustar la máscara de subred a /28 (255.255.255.240). Esto nos proporciona 16 direcciones IP, de las cuales 14 son utilizables para hosts.
 
 ![Imagen 3]()
 > Imagen 3 - .
