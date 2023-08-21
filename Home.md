@@ -66,7 +66,7 @@ Este enfoque de organización y conexión asegura una estructura lógica y orden
 > Tabla 1 - Cableado estructurado desde vista lógica.
 
 ![Tabla 2](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/a928f9a54c09ecc0d3cdc222092ec503c2e7a5e4/IMG2salaredes.jpg)
-> Tabla 2 - Racks con cableado estructurado.
+> Tabla 2 - Racks con cableado estructurado desde vista física.
 
 ### 2.3 Topología
 
@@ -106,7 +106,7 @@ Dado que solo necesitamos 10 direcciones IP, podemos ajustar la máscara de subr
 Tabla de Subneteo: 
 
 ![Imagen 3](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/4bf0d827ddb61bb63d962fbdc61d38f27d1c6941/SubneteoTab.jpg)
-> Tabla de subneteo de direcciones IPv4.
+> Imagen 3 - .
 
 
 #### Direccionamiento
