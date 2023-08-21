@@ -268,4 +268,17 @@ En conclusión, el grupo de trabajo considera que la presente práctica de labor
 [2] Polar91 (27/09/2017). Configure Multilayer Switch on Packet Tracer [Online]. Available: https://polar91.wordpress.com/2017/09/27/configure-multilayer-switch-on-packet-tracer/
 
 [3] "Small-medium-sized Enterprise Network", class notes for INFORM 275504-1, Departamento de Ingeniería, Universidad de la Sabana, 2023-2.
+
+[4] El Profe Tech (27/03/2023) Configurar SERVIDOR DNS Y WEB EN PACKET TRACER | Configurar servidor dns y http packet tracer [Online]. Available: https://www.youtube.com/watch?v=GKQszQ4ZGwY
+
+[5] Sal Rodriguez (07/02/2020) Crear Red con 3 router en Packet tracer [Online]. Available: https://youtu.be/v6Eo3e8pX38
+
+[6] El Profe Tech (31/08/2022) Configurar dos redes LAN (Dos ciudades) | Configuración Red WAN Packet Tracer [Online]. Available: https://youtu.be/M9LDWjAAqgk
+
+[7] Alvaro Rugama (19/07/2015) VLAN + DHCP [Online]. Available: https://www.youtube.com/watch?v=lAgDtUKnbf0
+
+[8] JLSOFTWARE (25/02/2021) Dhcp y Vlans Ipv4 en Switch multicapa | 2021 Cisco Packet Tracer [Online]. Available: https://www.youtube.com/watch?v=13ksikxagQw
+
+[9] Antonio Herrerías (23/02/2015) Configuración de 4 Teléfonos IP de Cisco - Simulación de Packet Tracer [Online]. Available: https://www.youtube.com/watch?v=9CRiZS4l8wg
+
 ‌
