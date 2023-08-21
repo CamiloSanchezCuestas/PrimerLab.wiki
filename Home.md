@@ -211,37 +211,18 @@ Para satisfacer los requisitos de los filtros de paquetes establecidos por el De
 
 #### 3.4.2 Verificación DHCP
 
+![Image 4]()
+> Imagen 9 - Verificación DHCP.
 
+#### 3.4.3 Verificación Conectividad Vlans
 
+![Image 4]()
+> Imagen 10 - Verificación conectividad misma y diferente Vlans.
 
+#### 3.4.7 Verificación servidores WEB y DNS
 
-#### 3.4.3 
-
-
-
-
-
-#### 3.4.4 Verificación Conectividad Vlans
-
-###### 3.4.4.1 Conectividad misma Vlan
-
-
-
-
-
-###### 3.4.4.2 Conectividad diferente Vlan
-
-
-
-#### 3.4.5 Verificación Socket-TCP
-
-
-#### 3.4.6 Verificación RIPV2
-
-#### 3.4.7 Verificación servidores WEB Y DNS
-
-
-#### 3.4.10 Verificación acceso a pagina WEB
+![Image 4]()
+> Imagen 11 - Verificación servidores WEB y DNS.
 
 ***
 ## 4. RESULTADOS Y ANÁLISIS
