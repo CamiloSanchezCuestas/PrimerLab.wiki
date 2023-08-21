@@ -148,6 +148,7 @@ Internet:
 R1_BOG, ISP_BOG, ISP_NET, ISP_ESP: Los enrutadores y proveedores de servicios están configurados con direcciones IP y máscaras de subred adecuadas para su función en la red.
 En resumen, este detallado esquema de direccionamiento permite una distribución eficiente de direcciones IP en función de las necesidades específicas de cada red y VLAN
 
+Tabla de direccionamiento: 
 
 ![Image 4](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/7e39e44f8e4c9cb3ce592c280fc8c6d4760daf11/TabDirecciona.jpg)
 > Tabla direccionamiento de la red.
