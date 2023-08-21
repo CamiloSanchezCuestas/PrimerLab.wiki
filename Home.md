@@ -268,10 +268,6 @@ En la red "Intranet BOG", la asignación de direcciones IP se realiza mediante u
 En conjunto, esta planificación y configuración detallada optimiza la conectividad, seguridad y administración de una red empresarial, permitiendo una comunicación efectiva, acceso a recursos y gestión simplificada de direcciones IP.
 
 
-### 4.3 Pregunta 3
-
-
-
 
 ***
 ## 5. Retos y Recomendaciones del grupo de trabajo
