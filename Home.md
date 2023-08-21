@@ -149,8 +149,8 @@ R1_BOG, ISP_BOG, ISP_NET, ISP_ESP: Los enrutadores y proveedores de servicios es
 En resumen, este detallado esquema de direccionamiento permite una distribución eficiente de direcciones IP en función de las necesidades específicas de cada red y VLAN
 
 
-![Image 4]()
-> Imagen 6 - .
+![Image 4](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/7e39e44f8e4c9cb3ce592c280fc8c6d4760daf11/TabDirecciona.jpg)
+> Tabla direccionamiento de la red.
  
 ***
 
