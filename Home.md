@@ -73,6 +73,9 @@ Para el caso de esta práctica de laboratorio, la topología de red empresarial 
 ![Image2](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/170ed084f74802b4097dc8350ac9a0eae2121ae3/2.png)
 > Imagen 2 - Topología de red señalizada por redes LAN y WAN.
 
+![Image2](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/a928f9a54c09ecc0d3cdc222092ec503c2e7a5e4/IMG2salaredes.jpg)
+> Imagen 2 - Topología de red señalizada por redes LAN y WAN.
+
 #### 2.3.1 Subneteo
 
 
