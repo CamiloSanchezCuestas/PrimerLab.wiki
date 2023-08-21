@@ -136,8 +136,6 @@ Se solicitó añadir un servidor DHCP a la intranet, así que la siguiente tarea
 
 ### 3.2 .
 
-#### 3.2.1 Configuración avanzada DHCP
-
 #### 3.2.2 Configuración Routing Protocol OSPF
 
 Para garantizar el acceso de todos los dispositivos se implemento el protocolo de enrutamiento OSPF, en cada router con conección al Internet/ISP. La configuración de OSPF se realizó en todos los routers mediante el comando "router ospf 1". Esto nos permitió definir las direcciones de las conexiones seriales en cada router, lo que facilitó la transferencia de información entre la red de Madrid y los servidores. En los routers conectados a las redes también configuramos el paso de tráfico de cada VLAN de manera adecuada, garantizando una comunicación fluida y segura.
