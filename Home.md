@@ -63,17 +63,17 @@ Hemos llevado a cabo estas conexiones utilizando los Patch Panel Interconexión,
 Este enfoque de organización y conexión asegura una estructura lógica y ordenada para nuestra simulación en Cisco, facilitando la administración y la representación de la red.
 
 ![Tabla 1](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/a928f9a54c09ecc0d3cdc222092ec503c2e7a5e4/IMG1salaredes.jpg)
-> Tabla 1 - Cableado estructurado desde vista lógica.
+> Imagen 2 - Cableado estructurado desde vista lógica.
 
 ![Tabla 2](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/a928f9a54c09ecc0d3cdc222092ec503c2e7a5e4/IMG2salaredes.jpg)
-> Tabla 2 - Racks con cableado estructurado desde vista física.
+> Imagen 3 - Racks con cableado estructurado desde vista física.
 
 ### 2.3 Topología
 
 Para el caso de esta práctica de laboratorio, la topología de red empresarial fue previsualizada, o mejor dicho ya venía prediseñada gracias al docente, es decir, dentro del documento dado al grupo de trabajo, en el apartado de "Procedimiento", en la figura 1 del documento (ver al final del párrafo) se podía visualizar la topología con la que se trabajó este laboratorio, en donde están presentes: una Zona Desmilitarizada donde se encuentran un servidor WEB y un servidor DNS con su respectivo switch. Así, también contamos con una sede, o mejor dicho red LAN llamada INTRANET en Bogotá con sus respectivos dispositivos, así como una red LAN llamada INTRANET en Madrid y la WAN Internet donde se encuentran los routers interconectados entre si (mejor identificador como ISP).
 
 ![Image2](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/170ed084f74802b4097dc8350ac9a0eae2121ae3/2.png)
-> Imagen 2 - Topología de red señalizada por redes LAN y WAN.
+> Imagen 4 - Topología de red señalizada por redes LAN y WAN.
 
 
 #### 2.3.1 Subneteo
@@ -106,7 +106,7 @@ Dado que solo necesitamos 10 direcciones IP, podemos ajustar la máscara de subr
 Tabla de Subneteo: 
 
 ![Imagen 3](https://github.com/CamiloSanchezCuestas/PrimerLab/blob/4bf0d827ddb61bb63d962fbdc61d38f27d1c6941/SubneteoTab.jpg)
-> Tabla subneteo de direcciones IPv4 - .
+> Imagen 5 - Tabla subneteo de direcciones IPv4 - .
 
 
 #### Direccionamiento
@@ -114,13 +114,7 @@ Tabla de Subneteo:
 
 
 ![Image 4]()
-> Imagen 4 - .
-
-
-
-![Image 5]()
-> Imagen 5 - .
-
+> Imagen 6 - .
  
 ***
 
